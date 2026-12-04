@@ -31,7 +31,7 @@ function getTable(int $cols = 10, int $rows = 10, string $color = 'yellow'): int
 	return $count;
 }
 
-// Логика: перехватываем вывод функции в буфер, чтобы он оказался внутри <body>
+// перехватываем вывод функции в буфер, чтобы он оказался внутри <body>
 ob_start();
 getTable(5, 4, 'lightgreen');
 getTable();
