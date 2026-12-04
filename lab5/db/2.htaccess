@@ -1,0 +1,3 @@
+Deny from all
+# Для Apache 2.4 без mod_access_compat вместо строки выше:
+# Require all denied
