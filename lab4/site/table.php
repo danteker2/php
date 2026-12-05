@@ -20,9 +20,9 @@ $table = ob_get_clean();
 ?>
 <form action="<?= $_SERVER['REQUEST_URI'] ?>" method="post">
   <label>Количество колонок: </label><br>
-  <input name="cols" type="text" value="<?= $cols ?>"><br>
+  <input name="cols" type="number" min="1" max="100" step="1" inputmode="numeric" value="<?= $cols ?>" required><br>
   <label>Количество строк: </label><br>
-  <input name="rows" type="text" value="<?= $rows ?>"><br>
+  <input name="rows" type="number" min="1" max="100" step="1" inputmode="numeric" value="<?= $rows ?>" required><br>
   <label>Цвет: </label><br>
   <input name="color" type="color" value="<?= htmlspecialchars($color) ?>" list="listColors">
   <datalist id="listColors">
