@@ -53,8 +53,12 @@ if (file_exists(FILE_NAME)) {
 <body>
 	<h1>Заполните форму</h1>
 	<form method="post" action="<?= $_SERVER['PHP_SELF'] ?>">
-		Имя: <input type="text" name="fname"><br>
-		Фамилия: <input type="text" name="lname"><br><br>
+		Имя: <input type="text" name="fname" pattern="[A-Za-zА-Яа-яЁё\s\-]+"
+			title="Только буквы (русские или латинские), пробелы и дефис"
+			maxlength="50" autocomplete="given-name" required><br>
+		Фамилия: <input type="text" name="lname" pattern="[A-Za-zА-Яа-яЁё\s\-]+"
+			title="Только буквы (русские или латинские), пробелы и дефис"
+			maxlength="50" autocomplete="family-name" required><br><br>
 		<input type="submit" value="Отправить!">
 	</form>
 	<?= $recordsHtml ?>
