@@ -46,7 +46,7 @@ if (isset($_FILES['fupload']) && $_FILES['fupload']['error'] !== UPLOAD_ERR_NO_F
 	<form enctype="multipart/form-data" action="<?= $_SERVER['PHP_SELF'] ?>" method="post">
 		<p>
 			<input type="hidden" name="MAX_FILE_SIZE" value="10485760">
-			<input type="file" name="fupload"><br>
+			<input type="file" name="fupload" accept="image/jpeg" required><br>
 			<button type="submit">Загрузить</button>
 		</p>
 	</form>
