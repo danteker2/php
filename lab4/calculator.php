@@ -56,7 +56,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
 	<form action="<?= $_SERVER['PHP_SELF'] ?>" method="post">
 		<p><label for="num1">Число 1</label><br>
-		<input type="text" name="num1" id="num1" value="<?= htmlspecialchars($num1) ?>" required></p>
+		<input type="number" step="any" inputmode="decimal" name="num1" id="num1" value="<?= htmlspecialchars($num1) ?>" required></p>
 
 		<p><label for="operator">Оператор</label><br>
 		<select name="operator" id="operator">
@@ -67,7 +67,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 		</select></p>
 
 		<p><label for="num2">Число 2</label><br>
-		<input type="text" name="num2" id="num2" value="<?= htmlspecialchars($num2) ?>" required></p>
+		<input type="number" step="any" inputmode="decimal" name="num2" id="num2" value="<?= htmlspecialchars($num2) ?>" required></p>
 
 		<button type="submit">Считать!</button>
 	</form>
