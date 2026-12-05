@@ -20,11 +20,16 @@ $menu = getMenu($leftMenu);
     <h1>Калькулятор школьника</h1>
     <form>
       <label>Число 1:</label><br>
-      <input name="num1" type="text"><br>
+      <input name="num1" type="number" step="any" inputmode="decimal" required><br>
       <label>Оператор: </label><br>
-      <input name="operator" type="text"><br>
+      <select name="operator">
+        <option value="+" selected>+</option>
+        <option value="-">-</option>
+        <option value="*">*</option>
+        <option value="/">/</option>
+      </select><br>
       <label>Число 2: </label><br>
-      <input name="num2" type="text"><br><br>
+      <input name="num2" type="number" step="any" inputmode="decimal" required><br><br>
       <input type="submit" value="Считать">
     </form>
   </section>
