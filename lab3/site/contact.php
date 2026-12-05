@@ -23,9 +23,9 @@ $menu = getMenu($leftMenu);
     <h2>Задайте вопрос</h2>
     <form method="post">
       <label>Тема письма: </label><br>
-      <input name="subject" type="text" size="50"><br>
+      <input name="subject" type="text" size="50" maxlength="100" required><br>
       <label>Содержание: </label><br>
-      <textarea name="body" cols="50" rows="10"></textarea><br><br>
+      <textarea name="body" cols="50" rows="10" maxlength="2000" required></textarea><br><br>
       <input type="submit" value="Отправить">
     </form>
   </section>
