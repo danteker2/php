@@ -4,7 +4,6 @@ on:
   push:
     branches:
       - main
-
   workflow_dispatch:
 
 permissions:
@@ -46,3 +45,11 @@ jobs:
             **/.env
             **/.env.*
             **/README*
+            **/php_errors.log
+            lab5/db/*.txt
+            lab5/upload/*.jpg
+            lab5/upload/*.jpeg
+            lab5/upload/*.png
+            lab5/upload/*.gif
+            lab5/upload/*.webp
+            lab5/upload/*.bmp
