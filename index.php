@@ -103,7 +103,7 @@ declare(strict_types=1);
 	<h2>Лабораторная работа № 7</h2>
 	<ul>
 		<li><a href="lab7/users.php">Задание 7.1 — <code>users.php</code></a></li>
-		<li><a href="lab7/classes.puml">Задание 7.2 — <code>classes.puml</code></a></li>
+		<li><a href="https://plantuml.apps.uni-hamburg.de/png/fOwz3i8m38JtFeN7LhGyGCM2c9WHSnMbfaGASPJqPu2-E_bhAoGa1ZRxV7V-57kWrOmZ7BNUdoIp5YqyCm3kPxXQD645sDdU2DM1Sf4FGL8dL52gf6WNdSYqqTOqd9Ix3BpFVRY6Q2jZSbkNsA8KwSsTfhEwKLxKC99OMrjCfTuthyYNGQFvmcr8ufz0PIZvZUTX0i7XLLKRK3Q_0G00">Задание 7.2 — <code>classes.puml</code></a></li>
 	</ul>
 
 	<h2>Лабораторная работа № 8</h2>
