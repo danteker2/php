@@ -7,6 +7,9 @@ lab5/upload/*.gif
 lab5/upload/*.webp
 lab5/upload/*.bmp
 
+# Конфигурация БД с паролем — только на хостинге
+lab8/config.php
+
 # Служебные файлы
 php_errors.log
 .ftp-deploy-sync-state.json
