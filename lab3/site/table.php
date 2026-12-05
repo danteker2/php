@@ -3,8 +3,7 @@ declare(strict_types=1);
 
 require_once __DIR__ . '/inc/lib.inc.php';
 require_once __DIR__ . '/inc/data.inc.php';
-
-// Логика
+//Логика
 $menu = getMenu($leftMenu);
 ob_start();
 getTable($cols, $rows, $color);
@@ -24,9 +23,9 @@ $table = ob_get_clean();
     <h1>Таблица умножения</h1>
     <form>
       <label>Количество колонок: </label><br>
-      <input name="cols" type="text" value=""><br>
+      <input name="cols" type="number" min="1" max="100" step="1" inputmode="numeric" required><br>
       <label>Количество строк: </label><br>
-      <input name="rows" type="text" value=""><br>
+      <input name="rows" type="number" min="1" max="100" step="1" inputmode="numeric" required><br>
       <label>Цвет: </label><br>
       <input name="color" type="color" value="#ff0000" list="listColors">
       <datalist id="listColors">
