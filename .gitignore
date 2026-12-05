@@ -1,0 +1,12 @@
+# Загруженные данные хранятся только на СПРИНТХОСТ
+lab5/db/*.txt
+lab5/upload/*.jpg
+lab5/upload/*.jpeg
+lab5/upload/*.png
+lab5/upload/*.gif
+lab5/upload/*.webp
+lab5/upload/*.bmp
+
+# Служебные файлы
+php_errors.log
+.ftp-deploy-sync-state.json
