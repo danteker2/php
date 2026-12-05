@@ -26,11 +26,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 ?>
 <form action="<?= $_SERVER['REQUEST_URI'] ?>" method="post">
   <label>Число 1:</label><br>
-  <input name="num1" type="text" value="<?= htmlspecialchars($num1) ?>"><br>
+  <input name="num1" type="number" step="any" inputmode="decimal" value="<?= htmlspecialchars($num1) ?>" required><br>
   <label>Оператор: </label><br>
-  <input name="operator" type="text" value="<?= htmlspecialchars($operator) ?>"><br>
+  <select name="operator">
+    <option value="+" <?= $operator === '+' ? 'selected' : '' ?>>+</option>
+    <option value="-" <?= $operator === '-' ? 'selected' : '' ?>>-</option>
+    <option value="*" <?= $operator === '*' ? 'selected' : '' ?>>*</option>
+    <option value="/" <?= $operator === '/' ? 'selected' : '' ?>>/</option>
+  </select><br>
   <label>Число 2: </label><br>
-  <input name="num2" type="text" value="<?= htmlspecialchars($num2) ?>"><br><br>
+  <input name="num2" type="number" step="any" inputmode="decimal" value="<?= htmlspecialchars($num2) ?>" required><br><br>
   <input type="submit" value="Считать">
 </form>
 <p><?= $resultMessage ?></p>
